@@ -1,0 +1,24 @@
+# requirements.txt — MossFormer2 Speech Separation
+# H100, CUDA 12.8, Ubuntu 24.04, Python 3.10
+#
+# KHÔNG cài torch ở đây — cài riêng qua setup.sh với đúng CUDA index
+# pip install torch==2.4.0 torchaudio==2.4.0 --index-url https://download.pytorch.org/whl/cu124
+
+soundfile==0.12.1
+scipy>=1.10.1
+numpy>=1.24.3
+librosa==0.10.2.post1
+ 
+pesq==0.0.4
+pystoi==0.3.3
+mir_eval==0.7
+ 
+torch-complex>=0.4.4
+rotary-embedding-torch==0.8.3
+ 
+yamlargparse==1.31.1
+torchinfo==1.8.0
+tqdm==4.67.0
+pyyaml
+tensorboard>=2.14.0
+huggingface-hub>=0.26.2

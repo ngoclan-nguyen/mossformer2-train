@@ -1,0 +1,19 @@
+# Dataset và checkpoints — không commit
+data/scp/
+data/Libri2Mix/
+checkpoints/
+logs/
+ClearerVoice-Studio/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Sinh ra khi chạy — không commit
+*.log
+*.pid
+nohup.out
